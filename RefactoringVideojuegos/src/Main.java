@@ -15,7 +15,7 @@ public class Main {
         p5.setHabilidad(new HabilidadCuerpoACuerpo());
         p6.setHabilidad(new HabilidadCuerpoACuerpo());
 
-        Videojuego deadlock = new Videojuego();
+        Videojuego deadlock = new Videojuego("Deadlock");
 
         deadlock.addPersonaje(p1);
         deadlock.addPersonaje(p2);

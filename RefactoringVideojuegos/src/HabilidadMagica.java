@@ -1,9 +1,9 @@
 public class HabilidadMagica extends TipoHabilidad {
-    private static final int dmgMultiplier = 2;
+    private static final int DMG_MULTIPLIER = 2;
 
     @Override
     public double calcularDanio(int danio) {
-        return danio * dmgMultiplier;
+        return danio * DMG_MULTIPLIER;
     };
 
     @Override

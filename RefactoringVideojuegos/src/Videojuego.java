@@ -6,7 +6,9 @@ public class Videojuego {
     private String nombre;
     private List<Personaje> personajes = new ArrayList<Personaje>();
 
-    public Videojuego() {}
+    public Videojuego(String nombre) {
+        this.nombre = nombre;
+    }
 
     public Personaje personajeConMasDanio() {
         // REFACTORING APLICADO:
